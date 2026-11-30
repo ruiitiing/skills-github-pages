@@ -1,4 +1,4 @@
 ---
 title: Welcome to my blog!
-There will be a previews of content in this blog
+content: There will be a preview of content in this blog
 ---
