@@ -1,3 +1,4 @@
 ---
-Title: Welcome to my blog!
+title: Welcome to my blog!
+There will be a previews of content in this blog
 ---
